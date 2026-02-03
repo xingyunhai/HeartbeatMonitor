@@ -1,0 +1,38 @@
+# 忽略构建文件
+target/
+.mvn/
+*.jar
+*.war
+*.ear
+
+# 忽略IDE文件
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略日志文件
+*.log
+logs/
+
+# 忽略测试文件
+**/test/
+**/target/test-classes/
+**/target/surefire-reports/
+
+# 忽略Git
+.git/
+.gitignore
+
+# 忽略配置文件（生产环境使用容器内配置）
+src/main/resources/application.properties
+src/main/resources/application-dev.properties
+
+# 忽略Docker Compose开发文件
+docker-compose-dev.yml
